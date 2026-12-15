@@ -7,7 +7,7 @@
 [![Python](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/built%20with-Streamlit-ff4b4b.svg)](https://streamlit.io/)
 
-[Demo Video](https://link-to-video) 
+[Demo Video](Video_demo/CW2_Video_Demo.mp4)
 
 <img src="Images\dashboard.png" alt="Dashboard screenshot" width="800">
 
@@ -105,7 +105,7 @@ CST1510_CW2/
 ## Author
 
 
-**Luis Fernandes** · Student ID: M01115336 · [GitHub](https://github.com/Luis-08-Dr)
+**Luis Fernandes** · Student ID: M01115336 · [GitHub](https://github.com/Luis-08-Dr/CST1510_CW2.git)
 
 Built for **CST1510**, Middlesex University.
 

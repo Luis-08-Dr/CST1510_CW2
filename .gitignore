@@ -24,6 +24,9 @@
 !.streamlit/
 !.streamlit/secrets.toml.example
 
+!Video_demo/
+!Video_demo/*.mp4
+
 # Never commit these
 __pycache__/
 *.pyc
