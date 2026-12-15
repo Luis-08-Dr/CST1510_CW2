@@ -27,6 +27,9 @@
 !Video_demo/
 !Video_demo/*.mp4
 
+!Images/
+!Images/*.png
+
 # Never commit these
 __pycache__/
 *.pyc
