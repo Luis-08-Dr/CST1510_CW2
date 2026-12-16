@@ -9,7 +9,7 @@
 
 [Demo Video](Video_demo/CW2_Video_Demo.mp4)
 
-<img src="Images\dashboard.png" alt="Dashboard screenshot" width="800">
+<img src="Images/dashboard.png" alt="Dashboard screenshot" width="800">
 
 </div>
 
@@ -43,11 +43,11 @@ This application simplifies the process of exploring and analysing global COVID-
 **Prerequisites:** Python 3.11+ and Git.
 
 ```bash
-git clone https://github.com/your-username/your-repo.git
-cd your-repo
+git clone https://github.com/Luis-08-Dr/CST1510_CW2.git
+cd CST1510_CW2
 python -m venv .venv
-source .venv/bin/activate          # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
+source .\.venv\Scripts\Activate.ps1          # Windows: .venv\Scripts\activate
+pip -m pip install -r requirements.txt
 python fetch_data.py               # download the data
 python load_data.py                # load it into the database
 streamlit run main.py
