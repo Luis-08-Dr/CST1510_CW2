@@ -117,5 +117,5 @@ Programme: Cyber Security & Digital Forensics.
 - **Libraries:** [requests](https://docs.python-requests.org/en/latest/index.html),  [Streamlit](https://docs.streamlit.io/), [bcrypt](https://pypi.org/project/bcrypt/), [pandas](https://pandas.pydata.org/)
 - **AI Service:** [Groq](https://groq.com/).
 - **Learning Resources:** CST1510 lecture materials and laboratory exercises from Weeks 8–12.
-- **Generative AI:** "Not used"*
+
 # CST1510_CW2
