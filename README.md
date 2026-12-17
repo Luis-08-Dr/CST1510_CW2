@@ -36,21 +36,21 @@ This application simplifies the process of exploring and analysing global COVID-
 | Database | SQLite |
 | Security | bcrypt, Streamlit secrets |
 | Data | pandas, requests |
-| AI | *(e.g. OpenAI / Gemini API)* |
+| AI | Groq API (OpenAI Python library) |
 
 ## Getting Started
 
 **Prerequisites:** Python 3.11+ and Git.
 
-```bash
+```powershell
 git clone https://github.com/Luis-08-Dr/CST1510_CW2.git
 cd CST1510_CW2
 python -m venv .venv
-source .\.venv\Scripts\Activate.ps1          # Windows: .venv\Scripts\activate
-pip -m pip install -r requirements.txt
-python fetch_data.py               # download the data
-python load_data.py                # load it into the database
-streamlit run main.py
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python fetch_data.py
+python load_data.py
+python -m streamlit run main.py
 ```
 
 ### Configuration
